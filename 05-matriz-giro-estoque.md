@@ -6,3 +6,28 @@ Aprendizado: inventário bom declara o que não contou.
 
 
 
+
+## Diagrama
+```mermaid
+flowchart TD
+  A[SKUs] --> B[Curva ABC]
+  B --> C[A: contagem total]
+  B --> D[B/C: amostragem declarada]
+  C --> E[Relatório de cobertura]
+  D --> E
+```
+## Regras
+- Ausência não é zero.
+- Custo histórico do corte.
+
+
+
+
+
+
+
+
+
+
+
+
